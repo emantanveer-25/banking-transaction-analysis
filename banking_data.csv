@@ -1,0 +1,21 @@
+transaction_id,account_id,name,transaction_type,amount,location,date
+1,ACC001,Ali Hassan,credit,5000,Lahore,2024-01-01
+2,ACC002,Sara Khan,debit,150000,Karachi,2024-01-02
+3,ACC003,Usman Malik,credit,2000,Islamabad,2024-01-03
+4,ACC001,Ali Hassan,debit,300000,Lahore,2024-01-04
+5,ACC004,Ayesha Raza,credit,8000,Peshawar,2024-01-05
+6,ACC002,Sara Khan,credit,50000,Karachi,2024-01-06
+7,ACC005,Bilal Ahmed,debit,500000,Lahore,2024-01-07
+8,ACC003,Usman Malik,debit,12000,Islamabad,2024-01-08
+9,ACC006,Hina Baig,credit,3000,Multan,2024-01-09
+10,ACC001,Ali Hassan,credit,750000,Lahore,2024-01-10
+11,ACC007,Kamran Ali,debit,9000,Karachi,2024-01-11
+12,ACC004,Ayesha Raza,debit,200000,Peshawar,2024-01-12
+13,ACC005,Bilal Ahmed,credit,15000,Lahore,2024-01-13
+14,ACC006,Hina Baig,debit,600000,Multan,2024-01-14
+15,ACC007,Kamran Ali,credit,4500,Karachi,2024-01-15
+16,ACC002,Sara Khan,debit,850000,Karachi,2024-01-16
+17,ACC003,Usman Malik,credit,7000,Islamabad,2024-01-17
+18,ACC008,Zara Noor,debit,25000,Lahore,2024-01-18
+19,ACC009,Fahad Mir,credit,11000,Karachi,2024-01-19
+20,ACC010,Nadia Shah,debit,920000,Islamabad,2024-01-20
